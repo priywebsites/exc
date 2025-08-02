@@ -1,17 +1,43 @@
 import { motion } from "framer-motion";
-import { fadeInUp, fadeInLeft, fadeInRight } from "../lib/animations";
+import { fadeInUp, fadeInLeft, fadeInRight, crazySlideIn, explosiveEntry, magneticHover } from "../lib/animations";
 import { Star, Users } from "lucide-react";
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-20 bg-gradient-light">
+    <section id="about" className="py-20 bg-gradient-to-br from-gray-50 via-white to-electric-blue/10 relative overflow-hidden">
+      {/* Floating geometric shapes */}
+      <motion.div
+        className="absolute top-20 left-10 w-20 h-20 bg-electric-blue/20 rounded-full"
+        animate={{
+          y: [0, -20, 0],
+          scale: [1, 1.2, 1],
+        }}
+        transition={{
+          duration: 4,
+          repeat: Infinity,
+          ease: "easeInOut",
+        }}
+      />
+      <motion.div
+        className="absolute bottom-20 right-20 w-32 h-32 bg-gradient-to-r from-electric-blue/10 to-gray-200/30 rounded-3xl"
+        animate={{
+          rotate: [0, 180, 360],
+          scale: [1, 0.8, 1],
+        }}
+        transition={{
+          duration: 8,
+          repeat: Infinity,
+          ease: "linear",
+        }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            variants={fadeInLeft}
+            variants={crazySlideIn}
+            className="relative z-10"
           >
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
               About Our

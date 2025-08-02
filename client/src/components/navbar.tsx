@@ -24,11 +24,16 @@ export function Navbar() {
 
   return (
     <motion.nav
-      initial={{ y: -100 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.8, ease: "easeOut" }}
-      className={`fixed w-full z-50 transition-all duration-300 ${
-        isScrolled ? "backdrop-blur-navbar border-b border-gray-200/10" : ""
+      initial={{ y: -100, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ 
+        duration: 1.2, 
+        ease: "backOut",
+        type: "spring",
+        damping: 15
+      }}
+      className={`fixed w-full z-50 transition-all duration-500 ${
+        isScrolled ? "backdrop-blur-navbar border-b border-electric-blue/30 bg-white/10" : "bg-black/20"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -59,14 +64,35 @@ export function Navbar() {
                 { name: "Our Work", id: "work" },
                 { name: "Reviews", id: "reviews" },
                 { name: "Find Us", id: "contact" },
-              ].map((item) => (
-                <button
+              ].map((item, index) => (
+                <motion.button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="text-white hover:text-electric-blue transition-colors duration-300 font-medium"
+                  whileHover={{ 
+                    scale: 1.1,
+                    y: -2,
+                    color: "#3b82f6",
+                    textShadow: "0 0 8px rgba(59, 130, 246, 0.8)"
+                  }}
+                  whileTap={{ scale: 0.95 }}
+                  initial={{ opacity: 0, y: -20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ 
+                    duration: 0.6, 
+                    delay: 0.1 * index,
+                    type: "spring",
+                    stiffness: 200
+                  }}
+                  className="text-white hover:text-electric-blue transition-all duration-300 font-medium relative"
                 >
                   {item.name}
-                </button>
+                  <motion.div
+                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-electric-blue"
+                    initial={{ scaleX: 0 }}
+                    whileHover={{ scaleX: 1 }}
+                    transition={{ duration: 0.3 }}
+                  />
+                </motion.button>
               ))}
             </motion.div>
           </div>

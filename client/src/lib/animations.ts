@@ -182,3 +182,91 @@ export const morphScale: Variants = {
     },
   },
 };
+
+export const crazySlideIn: Variants = {
+  hidden: {
+    opacity: 0,
+    x: -200,
+    y: 100,
+    rotate: -45,
+    scale: 0.5,
+  },
+  visible: {
+    opacity: 1,
+    x: 0,
+    y: 0,
+    rotate: 0,
+    scale: 1,
+    transition: {
+      type: "spring",
+      damping: 15,
+      stiffness: 100,
+      duration: 1.2,
+    },
+  },
+};
+
+export const explosiveEntry: Variants = {
+  hidden: {
+    opacity: 0,
+    scale: 0.1,
+    rotate: 180,
+  },
+  visible: {
+    opacity: 1,
+    scale: 1,
+    rotate: 0,
+    transition: {
+      type: "spring",
+      damping: 8,
+      stiffness: 300,
+      duration: 0.8,
+    },
+  },
+};
+
+export const liquidWave: Variants = {
+  hidden: {
+    opacity: 0,
+    scaleX: 0,
+    originX: 0,
+  },
+  visible: {
+    opacity: 1,
+    scaleX: 1,
+    transition: {
+      duration: 1.5,
+      ease: [0.25, 0.46, 0.45, 0.94],
+    },
+  },
+};
+
+export const magneticHover: Variants = {
+  rest: {
+    scale: 1,
+    rotate: 0,
+  },
+  hover: {
+    scale: 1.1,
+    rotate: [0, -5, 5, 0],
+    transition: {
+      duration: 0.4,
+      ease: "easeInOut",
+    },
+  },
+};
+
+export const glitchEffect: Variants = {
+  hidden: {
+    opacity: 0,
+    x: 0,
+  },
+  visible: {
+    opacity: 1,
+    x: [0, -5, 5, -2, 2, 0],
+    transition: {
+      duration: 0.6,
+      ease: "easeInOut",
+    },
+  },
+};
