@@ -37,7 +37,34 @@ const reviews = [
 
 export function ReviewsSection() {
   return (
-    <section id="reviews" className="py-20 bg-gradient-to-br from-white via-gray-50/50 to-electric-blue/5">
+    <section id="reviews" className="py-20 bg-gradient-to-br from-white via-electric-blue/5 to-gray-100 relative overflow-hidden">
+      {/* Crazy floating elements */}
+      <motion.div
+        className="absolute top-10 left-1/4 w-16 h-16 bg-gradient-to-r from-electric-blue/30 to-transparent rounded-full"
+        animate={{
+          x: [0, 100, -50, 0],
+          y: [0, -50, 50, 0],
+          scale: [1, 1.5, 0.8, 1],
+          rotate: [0, 180, 360],
+        }}
+        transition={{
+          duration: 8,
+          repeat: Infinity,
+          ease: "easeInOut",
+        }}
+      />
+      <motion.div
+        className="absolute bottom-20 right-1/4 w-12 h-12 bg-gradient-to-br from-gray-400/20 to-electric-blue/20 rounded-lg"
+        animate={{
+          rotate: [0, 45, 90, 135, 180, 225, 270, 315, 360],
+          scale: [1, 1.2, 1, 0.8, 1],
+        }}
+        transition={{
+          duration: 6,
+          repeat: Infinity,
+          ease: "linear",
+        }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"
@@ -72,8 +99,13 @@ export function ReviewsSection() {
             <motion.div
               key={index}
               variants={fadeInUp}
-              whileHover={{ y: -5 }}
-              transition={{ duration: 0.3 }}
+              whileHover={{ 
+                y: -10,
+                scale: 1.05,
+                rotateY: 8,
+                boxShadow: "0 20px 40px rgba(59, 130, 246, 0.2)"
+              }}
+              transition={{ duration: 0.4, type: "spring" }}
               className="bg-light-gray p-8 rounded-3xl shadow-lg hover:shadow-xl"
             >
               <div className="flex text-yellow-400 mb-4">

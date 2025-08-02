@@ -142,7 +142,6 @@ export function ServicesSection() {
                   whileTap={{ scale: 0.95 }}
                   className="btn-round bg-electric-blue text-white w-full py-3 text-center font-semibold flex items-center justify-center gap-2 hover:bg-electric-blue-light transform hover:scale-105 transition-all duration-300"
                 >
-                  <Phone size={16} />
                   Book with Joel
                 </motion.a>
               </motion.div>
@@ -180,7 +179,6 @@ export function ServicesSection() {
                 whileTap={{ scale: 0.95 }}
                 className="btn-round bg-white text-electric-blue px-8 py-3 font-semibold inline-flex items-center gap-2 hover:bg-gray-100 transform hover:scale-105 transition-all duration-300"
               >
-                <Phone size={16} />
                 Book with Joel
               </motion.a>
             </div>

@@ -1,10 +1,47 @@
 import { motion } from "framer-motion";
-import { fadeInUp, fadeInLeft, fadeInRight } from "../lib/animations";
+import { fadeInUp, fadeInLeft, fadeInRight, explosiveEntry, crazySlideIn } from "../lib/animations";
 import { MapPin, Phone, Clock } from "lucide-react";
 
 export function ContactSection() {
   return (
-    <section id="contact" className="py-20 bg-gradient-dark">
+    <section id="contact" className="py-20 bg-gradient-to-br from-gray-900 via-black to-electric-blue/20 text-white relative overflow-hidden">
+      {/* Animated particles */}
+      <motion.div
+        className="absolute top-20 left-1/4 w-2 h-2 bg-electric-blue rounded-full"
+        animate={{
+          y: [0, -100, 0],
+          opacity: [0, 1, 0],
+        }}
+        transition={{
+          duration: 3,
+          repeat: Infinity,
+          delay: 0,
+        }}
+      />
+      <motion.div
+        className="absolute top-40 right-1/3 w-3 h-3 bg-white rounded-full"
+        animate={{
+          y: [0, -120, 0],
+          opacity: [0, 1, 0],
+        }}
+        transition={{
+          duration: 4,
+          repeat: Infinity,
+          delay: 1,
+        }}
+      />
+      <motion.div
+        className="absolute bottom-40 left-1/2 w-1.5 h-1.5 bg-electric-blue/70 rounded-full"
+        animate={{
+          y: [0, -80, 0],
+          opacity: [0, 1, 0],
+        }}
+        transition={{
+          duration: 2.5,
+          repeat: Infinity,
+          delay: 2,
+        }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"

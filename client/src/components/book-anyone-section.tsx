@@ -4,7 +4,47 @@ import { Phone } from "lucide-react";
 
 export function BookAnyoneSection() {
   return (
-    <section className="py-20 bg-gradient-dark">
+    <section className="py-20 bg-gradient-to-tr from-electric-blue via-blue-600 to-purple-700 text-white relative overflow-hidden">
+      {/* Ultra crazy floating animations */}
+      <motion.div
+        className="absolute top-1/4 left-10 w-24 h-24 bg-white/20 rounded-full"
+        animate={{
+          x: [0, 200, -100, 300, 0],
+          y: [0, -100, 200, -50, 0],
+          scale: [1, 2, 0.5, 1.5, 1],
+          rotate: [0, 720, -360, 1080, 0],
+        }}
+        transition={{
+          duration: 15,
+          repeat: Infinity,
+          ease: "easeInOut",
+        }}
+      />
+      <motion.div
+        className="absolute bottom-1/4 right-20 w-16 h-16 bg-gradient-to-r from-yellow-400/30 to-white/30 rounded-lg"
+        animate={{
+          rotate: [0, 180, 360, 540, 720],
+          scale: [1, 0.3, 2, 0.8, 1],
+          skewX: [0, 25, -25, 15, 0],
+        }}
+        transition={{
+          duration: 10,
+          repeat: Infinity,
+          ease: "backInOut",
+        }}
+      />
+      <motion.div
+        className="absolute top-10 right-1/3 w-8 h-8 bg-electric-blue/60 rounded-full"
+        animate={{
+          y: [0, -300, 100, -150, 0],
+          opacity: [1, 0.2, 1, 0.5, 1],
+          scale: [1, 3, 0.2, 1.8, 1],
+        }}
+        transition={{
+          duration: 8,
+          repeat: Infinity,
+        }}
+      />
       <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"
