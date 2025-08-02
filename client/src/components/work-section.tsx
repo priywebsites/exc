@@ -3,19 +3,19 @@ import { fadeInUp, staggerContainer } from "../lib/animations";
 
 const workImages = [
   {
-    src: "https://d2zdpiztbgorvt.cloudfront.net/region1/us/618982/biz_photo/787786ff8f1749b0b7f39a8bd672f1-exquisite-barber-parlor-joel-biz-photo-9ebe3bc727a74b3781bca4e78a7381-booksy.jpeg?size=640x427",
+    src: "/Screenshot%202025-08-02%20at%203.24.56%20PM_1754166312454.png",
     alt: "Professional haircut with precise fade and styling",
   },
   {
-    src: "https://d2zdpiztbgorvt.cloudfront.net/region1/us/618982/biz_photo/8f7999e43cdc4e738f584c9383735e-exquisite-barber-parlor-joel-biz-photo-abb3c57a36c4445ba5af7510dfa264-booksy.jpeg?size=640x427",
+    src: "/Screenshot%202025-08-02%20at%203.24.43%20PM_1754166312455.png",
     alt: "Kids haircut with modern styling and clean lines",
   },
   {
-    src: "https://d2zdpiztbgorvt.cloudfront.net/region1/us/618982/biz_photo/8d63704ee4404eeeb313f1de36efff-exquisite-barber-parlor-joel-biz-photo-1ea878809fa14c6ea54a438e8b8b6b-booksy.jpeg?size=640x427",
+    src: "/Screenshot%202025-08-02%20at%203.24.29%20PM_1754166312455.png",
     alt: "Sharp fade haircut with professional finish",
   },
   {
-    src: "https://d2zdpiztbgorvt.cloudfront.net/region1/us/618982/biz_photo/ecd55432a96c40bfb8a49864878f0c-exquisite-barber-parlor-joel-biz-photo-eabb4fdae6f94cf3ac7027482d7e80-booksy.jpeg?size=640x427",
+    src: "/Screenshot%202025-08-02%20at%203.24.17%20PM_1754166312457.png",
     alt: "Modern men's haircut with beard styling",
   },
 ];

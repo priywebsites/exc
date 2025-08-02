@@ -101,8 +101,8 @@ export function AboutSection() {
             transition={{ duration: 0.3 }}
           >
             <img
-              src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-              alt="Professional barber at work"
+              src="/Screenshot%202025-08-02%20at%203.27.10%20PM_1754166446200.png"
+              alt="Exquisite Barber Parlor professional interior with barber chairs"
               className="rounded-3xl shadow-2xl w-full h-auto"
             />
           </motion.div>
