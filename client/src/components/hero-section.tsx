@@ -16,8 +16,8 @@ export function HeroSection() {
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-to-br from-black/70 via-gray-900/50 to-electric-blue/30 backdrop-blur-sm z-10" />
         <img
-          src="/attached_assets/Screenshot 2025-08-02 at 3.19.23 PM_1754165982349.png"
-          alt="Exquisite Barber Parlor interior"
+          src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080"
+          alt="Modern barbershop interior"
           className="w-full h-full object-cover brightness-40 filter"
         />
       </div>
