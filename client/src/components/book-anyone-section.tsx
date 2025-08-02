@@ -52,7 +52,7 @@ export function BookAnyoneSection() {
           viewport={{ once: true }}
           variants={fadeInUp}
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-[#0d0d0d]">
             Book with
             <span className="text-gradient"> Anyone</span>
           </h2>
