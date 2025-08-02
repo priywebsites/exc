@@ -4,7 +4,7 @@ import { Star, Users } from "lucide-react";
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-20 bg-light-gray">
+    <section id="about" className="py-20 bg-gradient-light">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <motion.div
@@ -48,7 +48,7 @@ export function AboutSection() {
                 <div className="flex justify-center mb-3">
                   <Star className="text-yellow-400 fill-current" size={32} />
                 </div>
-                <h3 className="text-3xl font-bold text-burgundy mb-2">5.0</h3>
+                <h3 className="text-3xl font-bold text-electric-blue mb-2">5.0</h3>
                 <p className="text-gray-600">Star Rating</p>
               </motion.div>
 
@@ -58,9 +58,9 @@ export function AboutSection() {
                 className="text-center p-6 bg-white rounded-3xl shadow-lg"
               >
                 <div className="flex justify-center mb-3">
-                  <Users className="text-burgundy" size={32} />
+                  <Users className="text-electric-blue" size={32} />
                 </div>
-                <h3 className="text-3xl font-bold text-burgundy mb-2">231+</h3>
+                <h3 className="text-3xl font-bold text-electric-blue mb-2">231+</h3>
                 <p className="text-gray-600">Happy Clients</p>
               </motion.div>
             </motion.div>

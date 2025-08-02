@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { fadeInUp, staggerContainer } from "../lib/animations";
+import { fadeInUp, staggerContainer, bounceIn, rotateIn, pulseScale } from "../lib/animations";
 import { Scissors, User, Users, Baby, Droplets } from "lucide-react";
 import { Phone } from "lucide-react";
 
@@ -50,7 +50,7 @@ const services = [
 
 export function ServicesSection() {
   return (
-    <section id="services" className="py-20 bg-white">
+    <section id="services" className="py-20 bg-gradient-to-br from-white via-gray-50 to-electric-blue/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"
@@ -89,20 +89,20 @@ export function ServicesSection() {
                   <motion.div
                     whileHover={{ rotate: 360 }}
                     transition={{ duration: 0.6 }}
-                    className="w-16 h-16 bg-burgundy/10 rounded-full flex items-center justify-center mx-auto mb-4"
+                    className="w-16 h-16 bg-electric-blue/10 rounded-full flex items-center justify-center mx-auto mb-4"
                   >
-                    <IconComponent className="text-2xl text-burgundy" size={28} />
+                    <IconComponent className="text-2xl text-electric-blue" size={28} />
                   </motion.div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-2">{service.title}</h3>
                   <p className="text-gray-600 mb-4">{service.description}</p>
-                  <div className="text-3xl font-bold text-burgundy mb-2">{service.price}</div>
+                  <div className="text-3xl font-bold text-electric-blue mb-2">{service.price}</div>
                   <p className="text-gray-500">{service.duration}</p>
                 </div>
                 <motion.a
                   href="tel:+15056394271"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="btn-round bg-burgundy text-white w-full py-3 text-center font-semibold flex items-center justify-center gap-2 hover:bg-burgundy-light transition-colors duration-300"
+                  className="btn-round bg-electric-blue text-white w-full py-3 text-center font-semibold flex items-center justify-center gap-2 hover:bg-electric-blue-light transform hover:scale-105 transition-all duration-300"
                 >
                   <Phone size={16} />
                   Book Now
@@ -121,7 +121,7 @@ export function ServicesSection() {
           whileHover={{ scale: 1.02 }}
           className="mt-8"
         >
-          <div className="bg-gradient-to-r from-burgundy to-burgundy-light p-8 rounded-3xl shadow-lg text-white">
+          <div className="bg-gradient-primary p-8 rounded-3xl shadow-lg text-white">
             <div className="text-center">
               <motion.div
                 whileHover={{ rotate: 360 }}
@@ -138,7 +138,7 @@ export function ServicesSection() {
                 href="tel:+15056394271"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="btn-round bg-white text-burgundy px-8 py-3 font-semibold inline-flex items-center gap-2 hover:bg-gray-100 transition-colors duration-300"
+                className="btn-round bg-white text-electric-blue px-8 py-3 font-semibold inline-flex items-center gap-2 hover:bg-gray-100 transform hover:scale-105 transition-all duration-300"
               >
                 <Phone size={16} />
                 Book Now

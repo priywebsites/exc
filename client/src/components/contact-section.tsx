@@ -4,7 +4,7 @@ import { MapPin, Phone, Clock } from "lucide-react";
 
 export function ContactSection() {
   return (
-    <section id="contact" className="py-20 bg-dark-gray">
+    <section id="contact" className="py-20 bg-gradient-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"
@@ -37,8 +37,8 @@ export function ContactSection() {
                   whileHover={{ x: 5 }}
                   className="flex items-start"
                 >
-                  <div className="w-12 h-12 bg-burgundy/10 rounded-full flex items-center justify-center mr-4 mt-1">
-                    <MapPin className="text-burgundy" size={20} />
+                  <div className="w-12 h-12 bg-electric-blue/10 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <MapPin className="text-electric-blue" size={20} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900 mb-1">Address</h4>
@@ -53,8 +53,8 @@ export function ContactSection() {
                   whileHover={{ x: 5 }}
                   className="flex items-start"
                 >
-                  <div className="w-12 h-12 bg-burgundy/10 rounded-full flex items-center justify-center mr-4 mt-1">
-                    <Phone className="text-burgundy" size={20} />
+                  <div className="w-12 h-12 bg-electric-blue/10 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <Phone className="text-electric-blue" size={20} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900 mb-1">Phone</h4>
@@ -66,8 +66,8 @@ export function ContactSection() {
                   whileHover={{ x: 5 }}
                   className="flex items-start"
                 >
-                  <div className="w-12 h-12 bg-burgundy/10 rounded-full flex items-center justify-center mr-4 mt-1">
-                    <Clock className="text-burgundy" size={20} />
+                  <div className="w-12 h-12 bg-electric-blue/10 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <Clock className="text-electric-blue" size={20} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900 mb-3">Business Hours</h4>
@@ -98,7 +98,7 @@ export function ContactSection() {
                   href="tel:+15056394271"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="btn-round bg-burgundy text-white w-full py-4 text-center font-semibold flex items-center justify-center gap-3 hover:bg-burgundy-light transition-colors duration-300"
+                  className="btn-round bg-electric-blue text-white w-full py-4 text-center font-semibold flex items-center justify-center gap-3 hover:bg-electric-blue-light transform hover:scale-105 transition-all duration-300"
                 >
                   <Phone size={20} />
                   Call Now to Book

@@ -101,3 +101,84 @@ export const floatAnimation: Variants = {
     },
   },
 };
+
+export const pulseScale: Variants = {
+  hidden: {
+    scale: 1,
+  },
+  visible: {
+    scale: [1, 1.05, 1],
+    transition: {
+      duration: 2,
+      repeat: Infinity,
+      ease: "easeInOut",
+    },
+  },
+};
+
+export const rotateIn: Variants = {
+  hidden: {
+    opacity: 0,
+    rotate: -180,
+    scale: 0.5,
+  },
+  visible: {
+    opacity: 1,
+    rotate: 0,
+    scale: 1,
+    transition: {
+      duration: 0.8,
+      ease: "easeOut",
+    },
+  },
+};
+
+export const slideInScale: Variants = {
+  hidden: {
+    opacity: 0,
+    x: -100,
+    scale: 0.8,
+  },
+  visible: {
+    opacity: 1,
+    x: 0,
+    scale: 1,
+    transition: {
+      duration: 0.6,
+      ease: "easeOut",
+    },
+  },
+};
+
+export const bounceIn: Variants = {
+  hidden: {
+    opacity: 0,
+    scale: 0.3,
+    y: 30,
+  },
+  visible: {
+    opacity: 1,
+    scale: 1,
+    y: 0,
+    transition: {
+      type: "spring",
+      damping: 10,
+      stiffness: 200,
+    },
+  },
+};
+
+export const morphScale: Variants = {
+  hidden: {
+    scale: 0,
+    borderRadius: "50%",
+  },
+  visible: {
+    scale: 1,
+    borderRadius: "20px",
+    transition: {
+      duration: 0.8,
+      ease: "backOut",
+    },
+  },
+};

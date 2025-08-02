@@ -41,7 +41,7 @@ export function Navbar() {
             onClick={() => scrollToSection("home")}
           >
             <span className="text-2xl font-bold text-white">Exquisite</span>
-            <span className="text-2xl font-bold text-burgundy">Parlor</span>
+            <span className="text-2xl font-bold text-electric-blue"> Barber Parlor</span>
           </motion.div>
 
           {/* Desktop Menu */}
@@ -63,7 +63,7 @@ export function Navbar() {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="text-white hover:text-burgundy transition-colors duration-300 font-medium"
+                  className="text-white hover:text-electric-blue transition-colors duration-300 font-medium"
                 >
                   {item.name}
                 </button>
@@ -75,7 +75,7 @@ export function Navbar() {
           <div className="md:hidden">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="text-white hover:text-burgundy transition-colors duration-300"
+              className="text-white hover:text-electric-blue transition-colors duration-300"
             >
               {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -102,7 +102,7 @@ export function Navbar() {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="text-white hover:text-burgundy block px-3 py-2 text-base font-medium w-full text-left"
+                  className="text-white hover:text-electric-blue block px-3 py-2 text-base font-medium w-full text-left"
                 >
                   {item.name}
                 </button>

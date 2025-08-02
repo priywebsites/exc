@@ -4,7 +4,7 @@ import { Phone } from "lucide-react";
 
 export function BookAnyoneSection() {
   return (
-    <section className="py-20 bg-dark-gray">
+    <section className="py-20 bg-gradient-dark">
       <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"
@@ -23,7 +23,7 @@ export function BookAnyoneSection() {
             href="tel:+15056394271"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="btn-round bg-burgundy text-white px-12 py-4 text-xl font-semibold inline-flex items-center gap-3 shadow-2xl hover:shadow-burgundy/25 hover:bg-burgundy-light transition-all duration-300"
+            className="btn-round bg-electric-blue text-white px-12 py-4 text-xl font-semibold inline-flex items-center gap-3 shadow-2xl hover:shadow-electric-blue/25 hover:bg-electric-blue-light transform hover:scale-105 transition-all duration-300"
           >
             <Phone size={24} />
             Book Now - (505) 639-4271

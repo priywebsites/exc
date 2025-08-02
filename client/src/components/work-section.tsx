@@ -22,7 +22,7 @@ const workImages = [
 
 export function WorkSection() {
   return (
-    <section id="work" className="py-20 bg-light-gray">
+    <section id="work" className="py-20 bg-gradient-to-tl from-gray-50 via-white to-electric-blue/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial="hidden"

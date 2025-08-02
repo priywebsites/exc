@@ -14,7 +14,7 @@ export function HeroSection() {
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-burgundy/30 z-10" />
+        <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-medium-gray/60 to-electric-blue/20 z-10" />
         <img
           src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080"
           alt="Modern barbershop interior"
@@ -55,10 +55,10 @@ export function HeroSection() {
         >
           <a
             href="tel:+15056394271"
-            className="btn-round bg-burgundy text-white px-8 py-4 text-lg font-semibold inline-flex items-center gap-3 shadow-2xl hover:shadow-burgundy/25 transition-all duration-300"
+            className="btn-round bg-electric-blue text-white px-8 py-4 text-lg font-semibold inline-flex items-center gap-3 shadow-2xl hover:shadow-electric-blue/25 hover:bg-electric-blue-light transition-all duration-300"
           >
             <Phone size={20} />
-            Book Now - Call Joel
+            Book Now
           </a>
         </motion.div>
       </div>
@@ -66,12 +66,16 @@ export function HeroSection() {
       {/* Scroll Indicator */}
       <motion.div
         initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.8, delay: 2 }}
+        animate={{ 
+          opacity: 1,
+          y: [0, 10, 0]
+        }}
+        transition={{ 
+          opacity: { duration: 0.8, delay: 2 },
+          y: { duration: 2, repeat: Infinity }
+        }}
         className="absolute bottom-10 left-1/2 transform -translate-x-1/2 cursor-pointer"
         onClick={scrollToNext}
-        animate={{ y: [0, 10, 0] }}
-        transition={{ duration: 2, repeat: Infinity }}
       >
         <ChevronDown className="text-white text-2xl" />
       </motion.div>

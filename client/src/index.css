@@ -13,7 +13,7 @@
   --card-foreground: hsl(20, 14.3%, 4.1%);
   --border: hsl(20, 5.9%, 90%);
   --input: hsl(20, 5.9%, 90%);
-  --primary: hsl(7, 82%, 30%);
+  --primary: hsl(219, 100%, 60%);
   --primary-foreground: hsl(0, 0%, 98%);
   --secondary: hsl(60, 4.8%, 95.9%);
   --secondary-foreground: hsl(24, 9.8%, 10%);
@@ -24,11 +24,15 @@
   --ring: hsl(20, 14.3%, 4.1%);
   --radius: 0.5rem;
   
-  /* Custom Barbershop Colors */
-  --burgundy: hsl(7, 82%, 30%);
-  --burgundy-light: hsl(7, 69%, 42%);
-  --dark-gray: hsl(0, 0%, 12%);
+  /* Custom Modern Colors */
+  --electric-blue: hsl(219, 100%, 60%);
+  --electric-blue-light: hsl(219, 80%, 70%);
+  --dark-gray: hsl(0, 0%, 8%);
+  --medium-gray: hsl(0, 0%, 15%);
   --light-gray: hsl(0, 0%, 97%);
+  --gradient-primary: linear-gradient(135deg, hsl(219, 100%, 60%), hsl(219, 80%, 70%));
+  --gradient-dark: linear-gradient(135deg, hsl(0, 0%, 8%), hsl(0, 0%, 15%));
+  --gradient-light: linear-gradient(135deg, hsl(0, 0%, 97%), hsl(0, 0%, 92%));
 }
 
 .dark {
@@ -42,7 +46,7 @@
   --card-foreground: hsl(0, 0%, 98%);
   --border: hsl(240, 3.7%, 15.9%);
   --input: hsl(240, 3.7%, 15.9%);
-  --primary: hsl(7, 82%, 30%);
+  --primary: hsl(219, 100%, 60%);
   --primary-foreground: hsl(0, 0%, 98%);
   --secondary: hsl(240, 3.7%, 15.9%);
   --secondary-foreground: hsl(0, 0%, 98%);
@@ -71,36 +75,52 @@
 }
 
 @layer utilities {
-  .text-burgundy {
-    color: var(--burgundy);
+  .text-electric-blue {
+    color: var(--electric-blue);
   }
   
-  .text-burgundy-light {
-    color: var(--burgundy-light);
+  .text-electric-blue-light {
+    color: var(--electric-blue-light);
   }
   
-  .bg-burgundy {
-    background-color: var(--burgundy);
+  .bg-electric-blue {
+    background-color: var(--electric-blue);
   }
   
-  .bg-burgundy-light {
-    background-color: var(--burgundy-light);
+  .bg-electric-blue-light {
+    background-color: var(--electric-blue-light);
   }
   
   .bg-dark-gray {
     background-color: var(--dark-gray);
   }
   
+  .bg-medium-gray {
+    background-color: var(--medium-gray);
+  }
+  
   .bg-light-gray {
     background-color: var(--light-gray);
   }
   
-  .border-burgundy {
-    border-color: var(--burgundy);
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .bg-gradient-dark {
+    background: var(--gradient-dark);
+  }
+  
+  .bg-gradient-light {
+    background: var(--gradient-light);
+  }
+  
+  .border-electric-blue {
+    border-color: var(--electric-blue);
   }
   
   .text-gradient {
-    background: linear-gradient(135deg, var(--burgundy), var(--burgundy-light));
+    background: var(--gradient-primary);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
