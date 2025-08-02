@@ -3,19 +3,19 @@ import { fadeInUp, staggerContainer } from "../lib/animations";
 
 const workImages = [
   {
-    src: "@assets/Screenshot 2025-08-02 at 3.24.56 PM_1754166312454.png",
+    src: "/attached_assets/Screenshot 2025-08-02 at 3.24.56 PM_1754166312454.png",
     alt: "Professional haircut with precise fade and styling",
   },
   {
-    src: "@assets/Screenshot 2025-08-02 at 3.24.43 PM_1754166312455.png",
+    src: "/attached_assets/Screenshot 2025-08-02 at 3.24.43 PM_1754166312455.png",
     alt: "Kids haircut with modern styling and clean lines",
   },
   {
-    src: "@assets/Screenshot 2025-08-02 at 3.24.29 PM_1754166312455.png",
+    src: "/attached_assets/Screenshot 2025-08-02 at 3.24.29 PM_1754166312455.png",
     alt: "Sharp fade haircut with professional finish",
   },
   {
-    src: "@assets/Screenshot 2025-08-02 at 3.24.17 PM_1754166312457.png",
+    src: "/attached_assets/Screenshot 2025-08-02 at 3.24.17 PM_1754166312457.png",
     alt: "Modern men's haircut with beard styling",
   },
 ];
